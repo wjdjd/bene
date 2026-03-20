@@ -1,0 +1,21 @@
+# Core
+aiogram==3.13.1
+pydantic==2.9.2
+pydantic-settings==2.6.1
+
+# Database
+sqlalchemy==2.0.36
+asyncpg==0.30.0
+alembic==1.14.0
+
+# Redis
+redis==5.2.0
+
+# Download
+yt-dlp==2024.11.18
+
+# HTTP — aiogram 3.13.1 requires aiohttp>=3.9,<3.11
+aiohttp==3.10.11
+
+# Utils
+python-dotenv==1.0.1
